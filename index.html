@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#091426">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Голос</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home"><i class="logo" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i>Голос</a>
+    <nav aria-label="Разделы"></nav>
+    <button class="settings" aria-label="Настройки и синхронизация"></button>
+  </header>
+  <main id="screen"></main>
+  <dialog id="modal"></dialog>
+  <output id="message" aria-live="polite"></output>
+</body>
+</html>
